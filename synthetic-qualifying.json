@@ -1,0 +1,24 @@
+{
+  "search_ms": [0, 7000],
+  "horizon_ms": [0, 36500],
+  "ahead_ms": 3000,
+  "behind_ms": 2000,
+  "minimum_window_ms": 1000,
+  "checkpoints": {
+    "out_lap_exit": [10000, 11000],
+    "push_start": [19000, 20000],
+    "push_sector_one": [28000, 29000]
+  },
+  "cars": {
+    "A": {
+      "out_lap_exit": [[9000, 10400]],
+      "push_start": [[26500, 26900]],
+      "push_sector_one": []
+    },
+    "B": {
+      "out_lap_exit": [],
+      "push_start": [],
+      "push_sector_one": [[26500, 28450]]
+    }
+  }
+}
